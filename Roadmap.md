@@ -1,1 +1,4 @@
 - [ ] Fix tests
+  - [ ] Modify `test-ident.ml` as we like
+  - [ ] Add `test` directory, and split it into small pieces of statements (to calculate test coverage)
+  - [ ] If we add some options, add sub-directories of them
